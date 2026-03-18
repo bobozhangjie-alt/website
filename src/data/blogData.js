@@ -1,0 +1,167 @@
+// 博客数据 - 项目、周更新、指标
+
+export const projects = [
+  {
+    id: "proj-001",
+    title: "构建日志博客",
+    description: "一个记录产品开发过程的个人博客，公开展示项目进展、实验和经验教训。",
+    status: "已上线",
+    stack: ["React", "Tailwind CSS", "Vite"],
+    date: "2024-01-15",
+    screenshot: "https://nocode.meituan.com/photo/search?keyword=blog,dashboard&width=800&height=450",
+    highlights: [
+      "时间轴式首页布局",
+      "项目详情页面",
+      "每周更新栏目",
+      "访客指标面板",
+    ],
+    github: "https://github.com",
+    demo: "#",
+  },
+  {
+    id: "proj-002",
+    title: "AI 写作助手",
+    description: "基于大语言模型的写作辅助工具，帮助创作者克服写作障碍，提升内容质量。",
+    status: "开发中",
+    stack: ["Next.js", "OpenAI API", "PostgreSQL", "Vercel"],
+    date: "2024-02-20",
+    screenshot: "https://nocode.meituan.com/photo/search?keyword=ai,writing&width=800&height=450",
+    highlights: [
+      "实时 AI 建议",
+      "多种写作风格",
+      "历史版本管理",
+      "导出为 Markdown",
+    ],
+    github: "https://github.com",
+    demo: "#",
+  },
+  {
+    id: "proj-003",
+    title: "开源指标追踪器",
+    description: "轻量级的个人项目指标追踪工具，支持访客统计、GitHub Star 追踪和订阅者管理。",
+    status: "实验中",
+    stack: ["TypeScript", "SQLite", "Express", "Chart.js"],
+    date: "2024-03-05",
+    screenshot: "https://nocode.meituan.com/photo/search?keyword=analytics,chart&width=800&height=450",
+    highlights: [
+      "无需第三方服务",
+      "自托管部署",
+      "实时数据更新",
+      "隐私优先设计",
+    ],
+    github: "https://github.com",
+    demo: "#",
+  },
+  {
+    id: "proj-004",
+    title: "命令行生产力工具",
+    description: "一套提升开发者日常工作效率的 CLI 工具集，包含任务管理、时间追踪和代码片段管理。",
+    status: "已归档",
+    stack: ["Go", "Cobra", "BoltDB"],
+    date: "2023-11-10",
+    screenshot: "https://nocode.meituan.com/photo/search?keyword=terminal,code&width=800&height=450",
+    highlights: [
+      "极速启动时间",
+      "离线优先",
+      "跨平台支持",
+      "插件系统",
+    ],
+    github: "https://github.com",
+    demo: null,
+  },
+];
+
+export const weeklyUpdates = [
+  {
+    id: "week-012",
+    week: "第 12 周",
+    date: "2024-03-18",
+    title: "构建日志正式上线",
+    summary: "终于把这个博客做出来了。花了整整一周时间设计时间轴布局和指标面板，过程中学到了很多关于信息架构的东西。",
+    items: [
+      { type: "shipped", text: "构建日志博客 v1.0 上线" },
+      { type: "shipped", text: "完成时间轴首页布局" },
+      { type: "learned", text: "CSS Grid 在复杂布局中的妙用" },
+      { type: "next", text: "添加 RSS 订阅功能" },
+    ],
+    readTime: "3 分钟",
+  },
+  {
+    id: "week-011",
+    week: "第 11 周",
+    date: "2024-03-11",
+    title: "AI 写作助手进入 Beta 测试",
+    summary: "本周将 AI 写作助手推送给了 20 位内测用户，收到了大量有价值的反馈。最大的问题是响应速度，正在优化中。",
+    items: [
+      { type: "shipped", text: "AI 写作助手 Beta 版发布" },
+      { type: "learned", text: "用户真正需要的是「建议」而非「替换」" },
+      { type: "struggle", text: "API 响应延迟超过 3 秒，用户体验差" },
+      { type: "next", text: "实现流式输出降低感知延迟" },
+    ],
+    readTime: "4 分钟",
+  },
+  {
+    id: "week-010",
+    week: "第 10 周",
+    date: "2024-03-04",
+    title: "指标追踪器的隐私困境",
+    summary: "在构建指标追踪器时，深入思考了数据隐私问题。最终决定采用完全自托管方案，不依赖任何第三方服务。",
+    items: [
+      { type: "shipped", text: "指标追踪器核心功能完成" },
+      { type: "learned", text: "隐私优先设计需要从架构层面考虑" },
+      { type: "learned", text: "SQLite 对于个人项目来说足够强大" },
+      { type: "next", text: "编写部署文档和 Docker 配置" },
+    ],
+    readTime: "5 分钟",
+  },
+  {
+    id: "week-009",
+    week: "第 9 周",
+    date: "2024-02-26",
+    title: "从失败的项目中学到的 5 件事",
+    summary: "命令行工具项目正式归档。虽然没有达到预期，但这段经历让我对产品市场契合度有了更深的理解。",
+    items: [
+      { type: "shipped", text: "CLI 工具 v2.0 最终版本发布" },
+      { type: "learned", text: "开发者工具需要极低的上手门槛" },
+      { type: "learned", text: "文档质量直接决定采用率" },
+      { type: "struggle", text: "没有找到愿意付费的用户群体" },
+    ],
+    readTime: "6 分钟",
+  },
+  {
+    id: "week-008",
+    week: "第 8 周",
+    date: "2024-02-19",
+    title: "重新思考构建的意义",
+    summary: "花了一整周时间阅读和思考，没有写一行代码。有时候停下来想清楚方向比埋头苦干更重要。",
+    items: [
+      { type: "learned", text: "「构建给自己用」是最好的产品验证方式" },
+      { type: "learned", text: "公开构建能带来意想不到的连接" },
+      { type: "next", text: "开始 AI 写作助手的原型设计" },
+    ],
+    readTime: "4 分钟",
+  },
+];
+
+export const metrics = {
+  visitors: {
+    total: 12847,
+    thisMonth: 2341,
+    growth: "+18%",
+  },
+  subscribers: {
+    total: 486,
+    thisMonth: 67,
+    growth: "+16%",
+  },
+  projects: {
+    total: 4,
+    shipped: 2,
+    inProgress: 1,
+  },
+  githubStars: {
+    total: 234,
+    thisMonth: 45,
+    growth: "+24%",
+  },
+};
